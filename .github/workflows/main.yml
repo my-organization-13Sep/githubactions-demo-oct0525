@@ -1,0 +1,18 @@
+# the key are given to you by githubactions
+#you cannot change them
+name: workflow to run linux commands
+# on what even we have to run the workflow
+on: workflow_dispatch 
+jobs:
+  job1: # give name to the job
+    runs-on: ubuntu-latest #run the job where? - on the ubuntu server
+    steps: 
+      - name: execute linux command
+        run: echo "hello world !"
+  job2: 
+    runs-on: ubuntu-24.04
+    steps:
+      - name: execute set of linux command
+        run: |
+          hostname -s
+          echo "hello you all !"
